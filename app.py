@@ -6,7 +6,7 @@ app=Flask(__name__)
 @app.route("/")
 def home():
     name=os.environ.get("STUDENT_NAME","Unknown student")
-    return f"<h1>Cloud Lab 2 - {name}</h1><p>Served by PaaS host: {socket.gethostname()}</p>"
+    return f"<h1>Cloud Lab 2 (v2) - {name}</h1><p>Served by PaaS host: {socket.gethostname()}</p>"
 
 @app.route("/health")
 def health():
